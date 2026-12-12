@@ -1,4 +1,11 @@
 package com.bidrush.catalog;
 
-public record Product(String id,String name) {
-}
+import java.math.BigDecimal;
+
+public record Product(
+        Long id,
+        String name,
+        String category,
+        BigDecimal price,
+        int quantity
+) {}
